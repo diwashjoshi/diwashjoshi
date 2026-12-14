@@ -3,13 +3,13 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/diwash-joshi-511695375/">
-    <img src="https://img.shields.io/badge/LINKEDIN-[YOUR%20NAME]-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LINKEDIN-DIWASH%20RAM%20JOSHI-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://github.com/diwashjoshi">
-    <img src="https://img.shields.io/badge/GITHUB-[YOUR%20USERNAME]-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GITHUB-DIWASHJOSHI-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   <a href="https://tryhackme.com/p/diwashjoshi">
-    <img src="https://img.shields.io/badge/TRYHACKME-[YOUR%20HANDLE]-C11111?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"/>
+    <img src="https://img.shields.io/badge/TRYHACKME-DIWASHJOSHI-C11111?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"/>
   </a>
 </p>
 
@@ -118,7 +118,7 @@ I use TryHackMe to develop practical cybersecurity skills through hands-on secur
 
 - 📧 **Email:** [diwashjoshi577@gmail.com](mailto:diwashjoshi577@gmail.com)
 - 💼 **LinkedIn:** [https://www.linkedin.com/in/diwash-joshi-511695375/](https://www.linkedin.com/in/diwash-joshi-511695375/)
-- 🧪 **TryHackMe:** [[https://tryhackme.com/p/[your-username]](https://tryhackme.com/p/diwashjoshi)]([https://tryhackme.com/p/[your-username]](https://tryhackme.com/p/diwashjoshi))
+- 🧪 **TryHackMe:** [(https://tryhackme.com/p/diwashjoshi)](https://tryhackme.com/p/diwashjoshi))
 - 💻 **GitHub:** [https://github.com/diwashjoshi](https://github.com/diwashjoshi)
 
 ---
