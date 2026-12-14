@@ -89,7 +89,7 @@ Designed a console-based billing system for a furniture store. The application t
 
 ---
 
-### 🧮 Furniture Store Billing System
+### 🧮 GUI-Based Calculator
 
 A simple Java Swing application capable of performing basic arithmetic operations through a graphical user interface.
 
