@@ -6,10 +6,10 @@
     <img src="https://img.shields.io/badge/LINKEDIN-DIWASH%20RAM%20JOSHI-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://github.com/diwashjoshi">
-    <img src="https://img.shields.io/badge/GITHUB-DIWASHJOSHI-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GITHUB-DIWASH RAM JOSHI-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   <a href="https://tryhackme.com/p/diwashjoshi">
-    <img src="https://img.shields.io/badge/TRYHACKME-DIWASHJOSHI-C11111?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"/>
+    <img src="https://img.shields.io/badge/TRYHACKME-DIWASH RAM JOSHI-C11111?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"/>
   </a>
 </p>
 
