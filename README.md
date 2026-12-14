@@ -118,7 +118,7 @@ I use TryHackMe to develop practical cybersecurity skills through hands-on secur
 
 - 📧 **Email:** [diwashjoshi577@gmail.com](mailto:diwashjoshi577@gmail.com)
 - 💼 **LinkedIn:** [https://www.linkedin.com/in/diwash-joshi-511695375/](https://www.linkedin.com/in/diwash-joshi-511695375/)
-- 🧪 **TryHackMe:** [(https://tryhackme.com/p/diwashjoshi)](https://tryhackme.com/p/diwashjoshi))
+- 🧪 **TryHackMe:** [(https://tryhackme.com/p/diwashjoshi)](https://tryhackme.com/p/diwashjoshi)
 - 💻 **GitHub:** [https://github.com/diwashjoshi](https://github.com/diwashjoshi)
 
 ---
