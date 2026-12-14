@@ -124,6 +124,5 @@ I use TryHackMe to develop practical cybersecurity skills through hands-on secur
 ---
 
 <p align="center"><b>Learning. Building. Securing.</b></p>
-```[cite: 1, 2, 3, 4, 5]
 
 ---
